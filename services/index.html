@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -44,19 +44,106 @@
   "url": "https://syntropyearth.com/services/",
   "description": "Advisory at the intersection of climate, health, and access.",
   "areaServed": "Worldwide",
-  "provider": { "@type": "Organization", "name": "Syntropy Earth", "url": "https://syntropyearth.com/" },
+  "provider": {
+    "@type": "Organization",
+    "name": "Syntropy Earth",
+    "url": "https://syntropyearth.com/",
+    "@id": "https://syntropyearth.com/#org",
+    "description": "Syntropy Earth is a climate health intelligence company in India. It measures what heat does to the people a workplace, a school or a programme depends on, and publishes the free India Climate Health Atlas.",
+    "slogan": "Climate Health Intelligence",
+    "foundingDate": "2026-06-22",
+    "areaServed": {
+      "@type": "Country",
+      "name": "India"
+    },
+    "knowsAbout": [
+      "climate health intelligence",
+      "occupational heat stress",
+      "wet-bulb globe temperature",
+      "heat action plans",
+      "climate and health",
+      "heat safety in schools",
+      "BRSR Principle 3",
+      "GRI 403"
+    ],
+    "founder": {
+      "@type": "Person",
+      "@id": "https://syntropyearth.com/about/#person",
+      "name": "Abhijith Magal",
+      "sameAs": [
+        "https://orcid.org/0009-0005-4026-5462",
+        "https://www.linkedin.com/in/abhijithmagal"
+      ]
+    }
+  },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Advisory services",
     "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Social Responsibility Programme Design", "description": "Design a social responsibility programme end to end around the company's own mission, built to survive a board question, an auditor, and a change of CSR head. Measurement mapped to BRSR and GRI." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Health Equity Programme Design", "description": "Health equity and patient access programme design for pharmaceutical, healthcare and diagnostics companies, with climate vulnerability inside the allocation logic from the first version." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Climate Access Stress Test (CAST)", "description": "A scored diagnostic of where climate is already breaking access, supply chain, workforce and demand, across four dimensions and a full climate year, with metrics that lift into a BRSR or funder report." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Implementation and Handover", "description": "Build the operating machine that runs a designed programme, then hand it to a trained person on the client side with a written operating manual." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Advisory Retainer", "description": "Standing oversight of a live programme and continuity of counsel between engagements, with a separate lighter route for climate-health founders." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Climate Literacy and Speaking", "description": "Leadership briefings, working series, university teaching and keynotes on what climate means for health and operations." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Launch Readiness Advisory", "description": "Read a launch plan against the four climate-access dimensions before access assumptions get built in and become expensive to remove." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Institutional Programme Work", "description": "Programme structuring, research support, evidence synthesis and delivery model design for UN bodies, development finance institutions and foundations." } }
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Social Responsibility Programme Design",
+          "description": "Design a social responsibility programme end to end around the company's own mission, built to survive a board question, an auditor, and a change of CSR head. Measurement mapped to BRSR and GRI."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Health Equity Programme Design",
+          "description": "Health equity and patient access programme design for pharmaceutical, healthcare and diagnostics companies, with climate vulnerability inside the allocation logic from the first version."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Climate Access Stress Test (CAST)",
+          "description": "A scored diagnostic of where climate is already breaking access, supply chain, workforce and demand, across four dimensions and a full climate year, with metrics that lift into a BRSR or funder report."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Implementation and Handover",
+          "description": "Build the operating machine that runs a designed programme, then hand it to a trained person on the client side with a written operating manual."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Advisory Retainer",
+          "description": "Standing oversight of a live programme and continuity of counsel between engagements, with a separate lighter route for climate-health founders."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Climate Literacy and Speaking",
+          "description": "Leadership briefings, working series, university teaching and keynotes on what climate means for health and operations."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Launch Readiness Advisory",
+          "description": "Read a launch plan against the four climate-access dimensions before access assumptions get built in and become expensive to remove."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Institutional Programme Work",
+          "description": "Programme structuring, research support, evidence synthesis and delivery model design for UN bodies, development finance institutions and foundations."
+        }
+      }
     ]
   }
 }
@@ -187,6 +274,7 @@
           <span class="nav-drop-panel">
             <a href="/about/">Company and founder</a>
             <a href="/about/questions/">Common questions</a>
+            <a href="/#who">Who it is for</a>
           </span>
         </span>
       </span>
@@ -199,7 +287,6 @@
             <a href="/climate-access/">Climate access (CAST)</a>
             <a href="/guide/">Guide</a>
             <a href="/conversations/">Conversations</a>
-            <a href="/brand-growth/">Brand &amp; Growth</a>
           </span>
         </span>
       </span>
@@ -220,6 +307,7 @@
     <a href="/about/">About</a>
     <a class="mm-sub" href="/about/">Company and founder</a>
     <a class="mm-sub" href="/about/questions/">Common questions</a>
+    <a class="mm-sub" href="/#who">Who it is for</a>
   </span>
   <span class="mm-group">
     <span class="mm-group-label">More</span>
@@ -228,7 +316,6 @@
     <a class="mm-sub" href="/climate-access/">Climate access (CAST)</a>
     <a class="mm-sub" href="/guide/">Guide</a>
     <a class="mm-sub" href="/conversations/">Conversations</a>
-    <a class="mm-sub" href="/brand-growth/">Brand &amp; Growth</a>
   </span>
   <a class="btn btn-primary" href="/book/" data-ev="nav_book_mobile">Book a site call</a>
 </div>
@@ -547,9 +634,9 @@
         <a href="/climate-access/">Climate access (CAST)</a>
         <a href="/guide/">Guide</a>
         <a href="/conversations/">Conversations</a>
-        <a href="/brand-growth/">Brand &amp; Growth</a>
         <a href="/about/">About</a>
         <a href="/about/questions/">Common questions</a>
+        <a href="/#who">Who it is for</a>
       </div>
       <div class="footer-col">
         <h4>Connect</h4>
