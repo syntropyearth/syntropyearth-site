@@ -14,7 +14,7 @@
   --a-hot: #C99A1B;   --a-hot-ink: #151B1E;
   --a-forty: #B3331F; --a-forty-ink: #FFFFFF;
   --a-sticky: #3E5F70; --a-sticky-ink: #FFFFFF;
-  --a-both: #5E2A46;  --a-both-ink: #FFFFFF;
+  --a-both: #2A0E22;  --a-both-ink: #FFFFFF;
   --a-a1: #4E8A5F; --a-a1-ink: #FFFFFF;
   --a-a2: #A9C27E; --a-a2-ink: #151B1E;
   --a-a3: #C99A1B; --a-a3-ink: #151B1E;
@@ -185,7 +185,11 @@
 .a-do h3 { font-family: var(--serif); font-weight: 500; font-size: 23px; line-height: 1.15; color: var(--ink); margin: .7rem 0 .55rem; }
 .a-do .a-dot { width: 26px; height: 6px; border-radius: 3px; }
 .a-do p { font-size: 15px; line-height: 1.55; color: var(--ink-2); }
-.a-do + .a-sub { font-size: 13.5px; margin-top: 1.2rem; }
+.a-who { font-size: 16.5px; line-height: 1.6; color: var(--ink-2); max-width: 74ch; margin-top: 1.4rem; }
+.a-who b { font-weight: 500; color: var(--ink); }
+.a-alarm { font-size: 15.5px; line-height: 1.55; color: var(--ink); max-width: 80ch; margin-top: 1.2rem; padding: 14px 18px; border-left: 4px solid var(--a-forty); background: #FBEFEA; border-radius: 0 8px 8px 0; }
+.a-alarm b { font-weight: 500; color: var(--a-forty); }
+.a-alarm + .a-sub { font-size: 13.5px; margin-top: 1.2rem; }
 
 .a-bridge .v-h2 { max-width: 20ch; }
 .a-bridge p.a-bridge-p { font-size: clamp(18px, 1.7vw, 21px); line-height: 1.55; max-width: 58ch; font-weight: 300; }
