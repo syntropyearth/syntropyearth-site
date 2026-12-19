@@ -14,7 +14,9 @@
   var slug = function (s) { return s.toLowerCase().replace(/[^a-z]+/g, '-'); };
 
   function sentence(p) {
-    var s = p.hot
+    var s = p.hold
+      ? 'In <b>' + p.n + '</b>, the count of days hotter than ' + p.n + ' is used to is <b class="a-k">being checked</b>. Two weather records disagree for 2026, so no number is shown yet.'
+      : p.hot
       ? 'In <b>' + p.n + '</b>, <b class="a-k">' + days(p.hot) + '</b> in 2026 were hotter than ' + p.n + ' is used to. A usual year has about ' + p.usual + '.'
       : 'In <b>' + p.n + '</b>, no day in 2026 was hotter than ' + p.n + ' is used to. A usual year has about ' + p.usual + '.';
     if (p.f) s += ' <b class="a-k">' + days(p.f) + '</b> reached 40\u00B0C or more.';
@@ -24,7 +26,7 @@
     return s;
   }
   function figs(p) {
-    var f = [['hot', 'Hot for ' + p.n, p.hot, ''], ['forty', 'At 40\u00B0C or more', p.f, ''], ['sticky', 'Sticky heat', p.st, '']];
+    var f = [p.hold ? ['', 'Hot for ' + p.n, '<small>being checked</small>', ''] : ['hot', 'Hot for ' + p.n, p.hot, ''], ['forty', 'At 40\u00B0C or more', p.f, ''], ['sticky', 'Sticky heat', p.st, '']];
     f.push(p.pmn ? ['a4', 'Days of poor air', p.pm, ' <small>of ' + p.pmn + '</small>'] : ['', 'Air', '<small>not joined yet</small>', '']);
     return f.map(function (x) {
       return '<div class="a-fig"><b>' + x[2] + x[3] + '</b><span>' + (x[0] ? '<i class="a-dot a-c-' + x[0] + '"></i>' : '') + x[1] + '</span></div>';
@@ -47,7 +49,7 @@
     q('figs').innerHTML = figs(p);
     var sv = q('stripe');
     sv.innerHTML = stripe(p);
-    sv.setAttribute('aria-label', p.n + ', 1 January to 16 November 2026: ' + p.f + ' days at 40 degrees or more, ' + p.st + ' sticky-heat days, ' + p.hot + ' days hot for ' + p.n);
+    sv.setAttribute('aria-label', p.n + ', 1 January to 16 November 2026: ' + p.f + ' days at 40 degrees or more, ' + p.st + ' sticky-heat days' + (p.hold ? '' : ', ' + p.hot + ' days hot for ' + p.n));
     var a = q('open');
     a.setAttribute('href', a.getAttribute('data-base') + '#' + slug(p.n));
     a.firstChild.nodeValue = 'Open ' + p.n + ' in the Atlas ';

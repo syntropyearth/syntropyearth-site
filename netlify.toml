@@ -14,6 +14,20 @@
   status = 301
   force = true
 
+# Brand & Growth was taken down on 2 December 2026. The page file stays in the
+# repository; visitors and search engines are sent to Social Impact.
+[[redirects]]
+  from = "/brand-growth/*"
+  to = "/social-impact/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/brand-growth"
+  to = "/social-impact/"
+  status = 301
+  force = true
+
 # Old services page -> Social Impact. Moved here from _redirects so every
 # redirect lives in one file. The force flag beats /services/index.html on disk.
 [[redirects]]
@@ -204,6 +218,11 @@
 
 [[headers]]
   for = "/*.md"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/READ-ME-FIRST.txt"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 

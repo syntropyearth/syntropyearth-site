@@ -27,7 +27,7 @@ function val(a, i, div) { const v = a[i]; return v <= -900 ? null : v / div; }
 function airCat(pm) { if (pm == null) return null; for (const a of AIR) if (pm <= a[0]) return a; }
 function heatCat(p, i) {
   const h = val(p.h, i, 10), w = val(p.w, i, 10);
-  const hot = h != null && h >= p.own, forty = h != null && h >= 40, st = w != null && w >= 31;
+  const hot = !p.hold && h != null && h >= p.own, forty = h != null && h >= 40, st = w != null && w >= 31;
   if ((hot || forty) && st) return 'both'; if (st) return 'sticky'; if (forty) return 'forty'; if (hot) return 'hot'; return 'usual';
 }
 const LENS = {
@@ -36,7 +36,7 @@ const LENS = {
       ['hot','Hot for here','The afternoon reached ' + deg(p.own) + ' or more. Only 5 days in 100 used to be that hot in ' + p.n + '.'],
       ['forty','40\u00B0C or more','The level at which India starts to call a heatwave on the plains.'],
       ['sticky','Sticky heat','Heat and damp air together reached the level where hard outdoor work needs long breaks, even in shade.'],
-      ['both','Hot and sticky','The two together. The hardest kind of day for the body.']] },
+      ['both','Hot and sticky','The two together. The hardest kind of day for the body.']].filter(l => !(p.hold && l[0] === 'hot')) },
   night: { cat: (p, i) => { const l = val(p.l, i, 10); return l == null ? 'none' : (l >= p.nown ? 'hot' : 'usual'); }, v: (p, i) => val(p.l, i, 10), order: ['usual','hot','none'], flag: c => c === 'hot',
     legend: p => [['usual','An ordinary night','for ' + p.n + '.'],
       ['hot','A warm night','It never got cooler than ' + deg(p.nown) + '. Only 5 nights in 100 used to stay that warm in ' + p.n + '.']] },
@@ -46,7 +46,8 @@ const LENS = {
 const idxOfMonth = m => DAYS.filter(d => d.m === m).map(d => d.i);
 function count(p, fn) { let n = 0; for (let i = 0; i < ND; i++) if (fn(i)) n++; return n; }
 function stat(p) {
-  return { hot: count(p, i => val(p.h, i, 10) >= p.own), f: count(p, i => val(p.h, i, 10) >= 40),
+  const raw = count(p, i => val(p.h, i, 10) >= p.own);
+  return { raw, hot: p.hold ? null : raw, f: count(p, i => val(p.h, i, 10) >= 40),
     st: count(p, i => { const w = val(p.w, i, 10); return w != null && w >= 31; }),
     wn: count(p, i => { const l = val(p.l, i, 10); return l != null && l >= p.nown; }),
     pmn: p.pm ? count(p, i => val(p.pm, i, 1) != null) : 0,
@@ -68,7 +69,8 @@ $('a-map').addEventListener('click', e => { const j = e.target.getAttribute && e
 
 function drawHead() {
   const p = cur, x = p.x;
-  let s = x.hot ? `In <b>${p.n}</b>, <b class="a-k">${days(x.hot)}</b> in 2026 were hotter than ${p.n} is used to. A usual year has about ${p.usual}.`
+  let s = p.hold ? `In <b>${p.n}</b>, the count of days hotter than ${p.n} is used to is <b class="a-k">being checked</b>. Two weather records disagree for 2026: one counts ${x.raw} days, the other ${p.chk}. No number is shown until a weather station settles it.`
+        : x.hot ? `In <b>${p.n}</b>, <b class="a-k">${days(x.hot)}</b> in 2026 were hotter than ${p.n} is used to. A usual year has about ${p.usual}.`
                : `In <b>${p.n}</b>, no day in 2026 was hotter than ${p.n} is used to. A usual year has about ${p.usual}.`;
   if (x.f) s += ` <b class="a-k">${days(x.f)}</b> reached 40\u00B0C or more.`;
   s += x.st ? ` <b class="a-k">${days(x.st)}</b> had sticky heat, when heat and damp air together make hard outdoor work unsafe without long breaks.` : ` No day reached the sticky-heat level.`;
@@ -80,7 +82,8 @@ function drawTiles() {
   const p = cur, x = p.x; let hi = -99, hd = 0; for (let i = 0; i < ND; i++) { const h = val(p.h, i, 10); if (h != null && h > hi) { hi = h; hd = i; } }
   const T = [
     ['', 'Hottest day', deg(hi), `${DAYS[hd].d} ${MN[DAYS[hd].m]}`],
-    ['hot', 'Days hot for here', x.hot, `${deg(p.own)} or more, ${p.n}'s own line. A usual year has about ${p.usual}.`],
+    p.hold ? ['', 'Days hot for here', '<small>Being checked</small>', `Our record counts ${x.raw}. NASA's record counts ${p.chk}. Neither is shown as the answer yet.`]
+           : ['hot', 'Days hot for here', x.hot, `${deg(p.own)} or more, ${p.n}'s own line. A usual year has about ${p.usual}.`],
     ['forty', 'Days at 40\u00B0C or more', x.f, 'India\u2019s heatwave level for the plains.'],
     ['sticky', 'Sticky-heat days', x.st, 'Heat and damp air together at the level where hard outdoor work needs long breaks.'],
     ['hot', 'Warm nights', x.wn, `Nights that never got cooler than ${deg(p.nown)}. A usual year has about ${p.nusual}.`]];
@@ -139,6 +142,7 @@ function drawDay() {
 function ord(n) { return n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'); }
 function drawYears() {
   const p = cur; if (lens === 'air') { $('a-years').innerHTML = ''; return; }
+  if (lens === 'heat' && p.hold) { $('a-years').innerHTML = `<p class="a-sub">The year-by-year count for ${p.n} is held back while its 2026 count is checked.</p>`; return; }
   const a = lens === 'heat' ? p.yc : p.nyc, u = lens === 'heat' ? p.usual : p.nusual, mx = Math.max(...a, 1), W = 480, H = 96, bw = W / 24;
   let g = ''; a.forEach((n, k) => { const hh = n / mx * (H - 26); g += `<rect class="a-yb${k === 23 ? ' now' : ''}" x="${(k * bw + 2).toFixed(1)}" y="${(H - 14 - hh).toFixed(1)}" width="${(bw - 4).toFixed(1)}" height="${Math.max(hh, 1).toFixed(1)}" rx="2"><title>${2003 + k}: ${n}</title></rect>`; });
   const uy = H - 14 - u / mx * (H - 26);
@@ -150,13 +154,13 @@ function drawYears() {
 
 function stripe(p) {
   let g = '', i = 0; while (i < ND) { const c = heatCat(p, i); let j = i; while (j < ND && heatCat(p, j) === c) j++; g += `<rect class="a-c-${c}" x="${i}" y="0" width="${j - i + 0.05}" height="10"/>`; i = j; }
-  return `<svg class="a-stripe" viewBox="0 0 ${ND} 10" preserveAspectRatio="none" role="img" aria-label="${p.n}: ${p.x.f} days at 40 degrees or more, ${p.x.st} sticky-heat days, ${p.x.hot} days hot for ${p.n}">${g}</svg>`;
+  return `<svg class="a-stripe" viewBox="0 0 ${ND} 10" preserveAspectRatio="none" role="img" aria-label="${p.n}: ${p.x.f} days at 40 degrees or more, ${p.x.st} sticky-heat days${p.hold ? '' : ', ' + p.x.hot + ' days hot for ' + p.n}">${g}</svg>`;
 }
 function drawSide() {
   const G = [['coast','On the coast'],['north','Northern plains'],['inland','West and centre, inland'],['plateau','Southern plateau']];
   const T = TOP.map(t => { const p = P.find(x => x.n === t[0]); return p ? { p, g: t[1] } : null; }).filter(Boolean);
   const axis = `<div class="a-side-axis"><div class="a-axis" aria-hidden="true">${MS.map(m => `<span>${m.charAt(0)}</span>`).join('')}</div></div>`;
-  $('a-side').innerHTML = G.map(g => `<div class="a-grp"><span class="a-lab">${g[1]}</span>${T.filter(t => t.g === g[0]).map(t => `<div class="a-srow"><span class="a-nm"><a href="#${slug(t.p.n)}">${t.p.n}</a></span>${stripe(t.p)}<span class="a-ct">${t.p.x.f} at 40\u00B0C \u00B7 ${t.p.x.st} sticky \u00B7 ${t.p.x.hot} hot for here</span></div>`).join('')}</div>`).join('') + axis;
+  $('a-side').innerHTML = G.map(g => `<div class="a-grp"><span class="a-lab">${g[1]}</span>${T.filter(t => t.g === g[0]).map(t => `<div class="a-srow"><span class="a-nm"><a href="#${slug(t.p.n)}">${t.p.n}</a></span>${stripe(t.p)}<span class="a-ct">${t.p.x.f} at 40\u00B0C \u00B7 ${t.p.x.st} sticky \u00B7 ${t.p.hold ? 'hot for here being checked' : t.p.x.hot + ' hot for here'}</span></div>`).join('')}</div>`).join('') + axis;
   const r = (g, k) => { const a = T.filter(t => t.g === g).map(t => t.p.x[k]); const lo = Math.min(...a), hi = Math.max(...a); return lo === hi ? '' + lo : lo + ' to ' + hi; };
   const coast40 = Math.max(...T.filter(t => t.g === 'coast').map(t => t.p.x.f)), bl = T.find(t => t.g === 'plateau').p;
   $('a-finding').innerHTML = `<p><b>On the coast</b>, ${coast40 === 0 ? 'no city reached 40\u00B0C on a single day' : 'the cities had ' + r('coast', 'f') + ' days at 40\u00B0C'}, and they had ${r('coast', 'st')} days of sticky heat.</p>
@@ -167,12 +171,14 @@ function drawSide() {
 }
 function drawTrust() {
   const p = cur, s = p.st; const L = [];
+  if (p.hold) L.push(`<b>${p.n}'s count of hot-for-here days is held back.</b> Our record counts ${p.x.raw} such days in 2026. NASA's independent daily record counts ${p.chk}. A gap that wide means one of the two is wrong for this place, so the page shows neither as the answer. The count returns once 2026 weather-station files are published and settle it.`);
   if (s.b != null) { const lowhigh = s.b < 0 ? 'lower' : 'higher';
     L.push(Math.abs(s.b) < 0.05 ? `<b>${p.n}'s afternoon highs</b> were checked against the weather station at ${s.n}, ${s.km} km away. Through 2024 and 2025 our source matched it on average, so nothing is adjusted.`
       : `<b>${p.n}'s afternoon highs</b> were checked against the weather station at ${s.n}, ${s.km} km away. Through 2024 and 2025 our source read ${f1(Math.abs(s.b))}\u00B0C ${lowhigh} than the station on average, so every high on this page is ${s.b < 0 ? 'raised' : 'lowered'} by ${f1(Math.abs(s.b))}\u00B0C.`); }
   else L.push(`<b>${p.n} has no weather station within 30 km</b> in the public station files (the nearest is ${s.n}, ${s.km} km away). The highs here are not adjusted and may read low on the hottest days.`);
   L.push(`<b>Afternoon highs</b> come from a public daily record on a 5 km grid (CHIRTS-ERA5, Climate Hazards Center, University of California). We compared it with 194 Indian weather stations for every day of 2024. On average it matched to within 0.2\u00B0C. On the hottest days it read about 1.1\u00B0C low, which is why each place is tied to its own station.`);
   L.push(`<b>"Hot for here"</b> means as hot as the hottest 5 days in 100 that this place saw from 2003 to 2020. It is a way of comparing a place with itself. It is not a medical threshold.`);
+  L.push(`<b>A second check on every place.</b> We counted the hot-for-here days of 2026 again from NASA's independent daily record. For 51 of the 56 places the two counts are within 15 days of each other, and the usual gap is 5 days.${p.hold ? '' : ` For ${p.n}, our record counts ${p.x.hot} and NASA's counts ${p.chk}.`} The five places that differ by more (Guwahati, Hyderabad, Mangaluru, Mumbai, Panaji) show no count until station files settle it. The 40\u00B0C and sticky-heat counts have not had this second check yet.`);
   L.push(`<b>Why every place has its own line.</b> No single temperature marks a heatwave everywhere. C40 Cities' 2026 workbook on communicating extreme heat asks each city to say which temperatures are no longer normal there. "Hot for here" does that for every place on this page.`);
   L.push(`<b>Sticky heat</b> is an estimate of heat and humidity together, in shade (wet bulb globe temperature), from the same record. The line of 31 is the top band used in workplace heat guidance. The estimate is missing for 30 September, 21 to 31 October and after 13 November.`);
   L.push(`<b>Night temperatures and humidity</b> come from NASA's public daily record, which sees the country in squares about 50 km wide${p.nb != null ? ', tied to the same station' : ''}. These are the least exact numbers on the page: tested against station nights in 2025, they were within 1.5\u00B0C about two times in three.`);
