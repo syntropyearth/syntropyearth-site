@@ -6,7 +6,7 @@ Climate health intelligence means knowing what the climate did to people's healt
 
 The India Climate Health Atlas is a free public page. For a place in India it shows how many days in 2026 were hotter than that place is used to, how many reached 40 degrees Celsius, how many had sticky heat, how warm the nights stayed and how the year compares with every year since 2003. It is a preview covering 56 places from 1 January to 16 November 2026, built from public weather and air records, and its figures are still being checked against weather-station files. Each place is judged against its own usual year, because one temperature does not mean the same thing in Bengaluru, Chennai and Kota.
 
-The first step for any organisation is a free look-back: one register for one site from last summer (attendance, a muster roll or an incident log, with names removed), and one page back showing the days that crossed the heat line at that place beside the days lost.
+The first step for any organisation is a free look-back: one register for one site from last summer (attendance, a muster roll or an incident log, with names and ID numbers removed), and one page back showing the days that crossed the heat line at that place beside the days lost.
 
 Who it is for: funders, CSR and sustainability heads who are asked what a heat programme changed; employers and sites; schools; governments and institutions; and, from 2028, insurers who design heat cover.
 
@@ -97,7 +97,8 @@ Explicitly not offered, and referred out: technical ESG, net-zero roadmapping, e
 
 - General enquiries: hello@syntropyearth.com
 - Privacy and legal: legal@syntropyearth.com
-- LinkedIn: https://www.linkedin.com/in/abhijithmagal
+- LinkedIn, company page: https://www.linkedin.com/company/syntropyearth
+- LinkedIn, founder: https://www.linkedin.com/in/abhijithmagal
 - YouTube: https://www.youtube.com/@abhijithmagal
 - Newsletter: Entropy Unplugged, fortnightly, free on LinkedIn
 

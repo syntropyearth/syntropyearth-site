@@ -297,7 +297,7 @@
         '<a class="sp-btn" href="/tools/unspent-csr-funds-calculator/" data-cavs="prompt">Check your unspent CSR position &rarr;</a>'
       : '<p class="sp-eyebrow">Free &middot; one page back</p>' +
         '<p class="sp-head">What did last summer\u2019s heat do to your own people?</p>' +
-        '<p class="sp-body">Send one register for one site from last summer, with names removed. One page comes back: the days that crossed the heat line, beside the days you lost.</p>' +
+        '<p class="sp-body">Send one register for one site from last summer, with names and ID numbers removed. One page comes back: the days that crossed the heat line, beside the days you lost.</p>' +
         '<a class="sp-btn" href="/book/" data-ev="prompt_lookback">Ask for a free look-back &rarr;</a>') +
     '<hr class="sp-rule">' +
     '<p class="sp-eyebrow-2">Stay connected</p>' +
