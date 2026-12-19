@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Thinking: Climate, Health and Access | Syntropy Earth</title>
-<meta name="description" content="Essays and methods on climate, health and access: social responsibility money, BRSR and GRI reporting, heat as a duty of care, dengue, cold chains in the monsoon, and choosing where to work. Written from India, for anyone carrying the obligation.">
+<meta name="description" content="Essays and methods on climate, health and access in India: heat as a duty of care, CSR money, BRSR and GRI reporting, dengue, cold chains and where to work.">
 <link rel="canonical" href="https://syntropyearth.com/thinking/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="author" content="Abhijith Magal">
@@ -19,7 +19,7 @@
 <meta property="og:image" content="https://syntropyearth.com/og-image-2026-09.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Syntropy Earth, social impact and climate-health advisory">
+<meta property="og:image:alt" content="Syntropy Earth, Climate Health Intelligence">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Thinking: Climate, Health and Access | Syntropy Earth">
@@ -35,7 +35,7 @@
 <!-- Bump ?v= whenever styles.css changes. netlify.toml sets a one-year
      immutable cache, so an un-bumped string means nobody sees the new CSS. -->
 <link rel="stylesheet" href="/styles.css?v=330">
-<link rel="stylesheet" href="/v11.css?v=4">
+<link rel="stylesheet" href="/v11.css?v=6">
 
 <!-- ANALYTICS: GTM-WG7CWTHG is injected site-wide by Netlify Snippet Injection.
      It must NOT be hardcoded here, and gtag.js is not loaded on this site.
@@ -53,8 +53,11 @@
       "url": "https://syntropyearth.com/",
       "logo": "https://syntropyearth.com/favicon.svg",
       "email": "hello@syntropyearth.com",
-      "description": "Syntropy Earth is a founder-led advisory firm running two practices: social impact programme design and delivery, and brand and growth consultancy.",
-      "areaServed": "Worldwide",
+      "description": "Syntropy Earth is a climate health intelligence company in India. It measures what heat does to the people a workplace, a school or a programme depends on, and publishes the free India Climate Health Atlas.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Bengaluru",
@@ -63,12 +66,29 @@
       },
       "founder": {
         "@type": "Person",
+        "@id": "https://syntropyearth.com/about/#person",
         "name": "Abhijith Magal",
-        "jobTitle": "Founder"
+        "sameAs": [
+          "https://orcid.org/0009-0005-4026-5462",
+          "https://www.linkedin.com/in/abhijithmagal"
+        ]
       },
       "sameAs": [
+        "https://www.linkedin.com/company/syntropyearth",
         "https://www.linkedin.com/in/abhijithmagal",
         "https://www.youtube.com/@abhijithmagal"
+      ],
+      "slogan": "Climate Health Intelligence",
+      "foundingDate": "2026-06-22",
+      "knowsAbout": [
+        "climate health intelligence",
+        "occupational heat stress",
+        "wet-bulb globe temperature",
+        "heat action plans",
+        "climate and health",
+        "heat safety in schools",
+        "BRSR Principle 3",
+        "GRI 403"
       ]
     },
     {
@@ -475,9 +495,10 @@
         <path class="arc arc-3" d="M 24,15 A 9,9 0 0,1 33,24" stroke="#E4571B" stroke-width="1.75" stroke-linecap="round"/>
         <circle class="dot" cx="24" cy="24" r="2.5" fill="#E4571B"/>
       </svg>
-      <span class="wordmark">Syntropy Earth</span>
+      <span class="brand-lockup"><span class="wordmark">Syntropy Earth</span><span class="brand-tag">Climate Health Intelligence</span></span>
     </a>
     <div class="nav-links">
+      <a href="/climate-health-atlas/">Climate Health Atlas</a>
       <a href="/heat-safe-workers/">Heat-Safe Workers</a>
       <a href="/heat-ready-schools/">Heat-Ready Schools</a>
       <a href="/season/">The season</a>
@@ -489,6 +510,7 @@
           <span class="nav-drop-panel">
             <a href="/about/">Company and founder</a>
             <a href="/about/questions/">Common questions</a>
+            <a href="/#who">Who it is for</a>
           </span>
         </span>
       </span>
@@ -501,7 +523,6 @@
             <a href="/climate-access/">Climate access (CAST)</a>
             <a href="/guide/">Guide</a>
             <a href="/conversations/">Conversations</a>
-            <a href="/brand-growth/">Brand &amp; Growth</a>
           </span>
         </span>
       </span>
@@ -512,6 +533,7 @@
 </nav>
 
 <div class="mobile-menu" id="mobile-menu">
+  <a href="/climate-health-atlas/">Climate Health Atlas</a>
   <a href="/heat-safe-workers/">Heat-Safe Workers</a>
   <a href="/heat-ready-schools/">Heat-Ready Schools</a>
   <a href="/season/">The season</a>
@@ -521,6 +543,7 @@
     <a href="/about/">About</a>
     <a class="mm-sub" href="/about/">Company and founder</a>
     <a class="mm-sub" href="/about/questions/">Common questions</a>
+    <a class="mm-sub" href="/#who">Who it is for</a>
   </span>
   <span class="mm-group">
     <span class="mm-group-label">More</span>
@@ -529,7 +552,6 @@
     <a class="mm-sub" href="/climate-access/">Climate access (CAST)</a>
     <a class="mm-sub" href="/guide/">Guide</a>
     <a class="mm-sub" href="/conversations/">Conversations</a>
-    <a class="mm-sub" href="/brand-growth/">Brand &amp; Growth</a>
   </span>
   <a class="btn btn-primary" href="/book/" data-ev="nav_book_mobile">Book a site call</a>
 </div>
@@ -670,6 +692,26 @@
         <h3>From Belém to Antalya: what the first health adaptation plan means for companies in India</h3>
         <p>The plan binds governments, not companies. The question from head office will still arrive, in the plan's vocabulary.</p>
       </a>
+      <a class="article-card" href="/thinking/brsr-core-assessment-or-assurance-sebi/">
+        <p class="article-meta">Disclosure</p>
+        <h3>Assessment or assurance: what SEBI actually changed in BRSR Core.</h3>
+        <p>SEBI's March 2025 circular replaced reasonable assurance with assessment or assurance. What changed, and what did not.</p>
+      </a>
+      <a class="article-card" href="/thinking/corporate-laws-amendment-bill-2026-section-135/">
+        <p class="article-meta">Section 135</p>
+        <h3>What the Corporate Laws (Amendment) Bill 2026 changes about Section 135, and what it does not.</h3>
+        <p>The Bill would lift the CSR net profit trigger to Rs 10 crore. It is not law. What it proposes and how to budget.</p>
+      </a>
+      <a class="article-card" href="/thinking/csrd-omnibus-non-eu-parent-health-disclosure/">
+        <p class="article-meta">Disclosure</p>
+        <h3>CSRD after Omnibus I: which groups still report, and what that asks of a subsidiary outside the EU.</h3>
+        <p>The EU cut CSRD scope to groups above 1,000 employees. Who still reports, and what a subsidiary outside the EU should collect.</p>
+      </a>
+      <a class="article-card" href="/thinking/reporting-standards-health-access-coverage/">
+        <p class="article-meta">Disclosure</p>
+        <h3>BRSR, ESRS, GRI, ISSB: which standard asks whether care actually reached anyone?</h3>
+        <p>Four reporting standards compared on one question: does any ask whether care reached people? None does.</p>
+      </a>
       </div>
     </div>
 
@@ -752,6 +794,26 @@
         <h3>Why the heat season is a healthcare operations problem</h3>
         <p>The connection most organisations are missing in their summer preparedness planning.</p>
       </a>
+      <a class="article-card" href="/thinking/air-quality-healthcare-access/">
+        <p class="article-meta">Evidence</p>
+        <h3>Air quality is an access problem too. The respiratory story is the half that gets counted.</h3>
+        <p>Bad air sends respiratory patients to clinics. It also keeps everyone else away, and programme data files that as dropout.</p>
+      </a>
+      <a class="article-card" href="/thinking/ambient-heat-medicine-stability-access/">
+        <p class="article-meta">Evidence</p>
+        <h3>The cold chain ended at the clinic. The heat did not.</h3>
+        <p>Stability testing for hot, humid markets runs at 30°C. Medicines then sit in vehicles, storerooms and homes that run hotter.</p>
+      </a>
+      <a class="article-card" href="/thinking/climate-displacement-continuity-of-care/">
+        <p class="article-meta">Evidence</p>
+        <h3>When the emergency ends and the access gap does not.</h3>
+        <p>Disasters caused 29.9 million internal displacements in 2025. Nobody counts the treatment relationships that broke with them.</p>
+      </a>
+      <a class="article-card" href="/thinking/water-health-facilities-access/">
+        <p class="article-meta">Evidence</p>
+        <h3>When the clinic has no water.</h3>
+        <p>85% of health facilities had a basic water service in 2025. Basic means present, not reliable. What stops first when water fails.</p>
+      </a>
       </div>
     </div>
 
@@ -799,6 +861,11 @@
         <h3>Implementing partner screening: eligible is not the same as suitable</h3>
         <p>The law says who may receive CSR money, never how to choose between them. IPSS v1.0 is a published method for that choice.</p>
       </a>
+      <a class="article-card" href="/thinking/physical-risk-versus-access-risk/">
+        <p class="article-meta">Method</p>
+        <h3>Your climate risk assessment found the flood. It did not find the patient.</h3>
+        <p>A physical climate risk assessment shows which assets are exposed. It cannot show whether care reached anyone.</p>
+      </a>
       </div>
     </div>
 
@@ -830,7 +897,7 @@
 </section>
 
 <footer class="footer">
-  <p class="footer-line">Syntropy Earth measures what heat does to the people a workplace or school depends on, one season at a time. <a href="/heat-safe-workers/">Heat-Safe Workers</a>, <a href="/heat-ready-schools/">Heat-Ready Schools</a>, or <a href="/book/" data-ev="footer_book">book a site call</a>.</p>
+  <p class="footer-line">Syntropy Earth is a climate health intelligence company. It measures what heat does to the people a workplace, a school or a programme depends on, one season at a time. <a href="/climate-health-atlas/">See your city in the Atlas</a>, <a href="/heat-safe-workers/">Heat-Safe Workers</a>, <a href="/heat-ready-schools/">Heat-Ready Schools</a>, or <a href="/book/" data-ev="footer_book">book a site call</a>.</p>
   <div class="footer-inner">
     <div>
       <div class="footer-brand">
@@ -842,12 +909,13 @@
       </svg>
         <span class="wordmark">Syntropy Earth</span>
       </div>
-      <p class="footer-tag">Heat and health &middot; measured at the site</p>
+      <p class="footer-tag">Climate Health Intelligence</p>
     </div>
 
     <div class="footer-cols footer-cols-3">
       <div class="footer-col">
         <h4>Heat programmes</h4>
+        <a href="/climate-health-atlas/">India Climate Health Atlas</a>
         <a href="/heat-safe-workers/">Heat-Safe Workers season</a>
         <a href="/heat-ready-schools/">Heat-Ready Schools sprint</a>
         <a href="/season/">The season: how it works</a>
@@ -862,9 +930,9 @@
         <a href="/climate-access/">Climate access (CAST)</a>
         <a href="/guide/">Guide</a>
         <a href="/conversations/">Conversations</a>
-        <a href="/brand-growth/">Brand &amp; Growth</a>
         <a href="/about/">About</a>
         <a href="/about/questions/">Common questions</a>
+        <a href="/#who">Who it is for</a>
       </div>
       <div class="footer-col">
         <h4>Connect</h4>
@@ -886,7 +954,7 @@
   </div>
 </footer>
 
-<script src="/js/main.js?v=340"></script>
+<script src="/js/main.js?v=341"></script>
 <script src="/js/v11.js?v=3"></script>
 </body>
 </html>

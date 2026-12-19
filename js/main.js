@@ -287,13 +287,18 @@
   var el = document.createElement('div');
   el.id = 'se-prompt';
   el.setAttribute('role', 'complementary');
-  el.setAttribute('aria-label', 'Free scorecard and newsletter');
+  el.setAttribute('aria-label', 'A free first step and the newsletter');
   el.innerHTML =
     '<button class="sp-close" type="button" aria-label="Dismiss">&times;</button>' +
-    '<p class="sp-eyebrow">Free &middot; runs in your browser</p>' +
-    '<p class="sp-head">Still reading?</p>' +
-    '<p class="sp-body">Will this year\u2019s CSR money still be yours on 31 March? The calculator runs the commencement test on every project and returns what is spent, what is protected, and what is at risk.</p>' +
-    '<a class="sp-btn" href="/tools/unspent-csr-funds-calculator/" data-cavs="prompt">Check your unspent CSR position &rarr;</a>' +
+    (/section-135|implementing-partner/.test(path)
+      ? '<p class="sp-eyebrow">Free &middot; runs in your browser</p>' +
+        '<p class="sp-head">Still reading?</p>' +
+        '<p class="sp-body">Will this year\u2019s CSR money still be yours on 31 March? The calculator runs the commencement test on every project and returns what is spent, what is protected, and what is at risk.</p>' +
+        '<a class="sp-btn" href="/tools/unspent-csr-funds-calculator/" data-cavs="prompt">Check your unspent CSR position &rarr;</a>'
+      : '<p class="sp-eyebrow">Free &middot; one page back</p>' +
+        '<p class="sp-head">What did last summer\u2019s heat do to your own people?</p>' +
+        '<p class="sp-body">Send one register for one site from last summer, with names and ID numbers removed. One page comes back: the days that crossed the heat line, beside the days you lost.</p>' +
+        '<a class="sp-btn" href="/book/" data-ev="prompt_lookback">Ask for a free look-back &rarr;</a>') +
     '<hr class="sp-rule">' +
     '<p class="sp-eyebrow-2">Stay connected</p>' +
     '<p class="sp-body-2">Entropy Unplugged, fortnightly on LinkedIn. One click, no email address changes hands.</p>' +

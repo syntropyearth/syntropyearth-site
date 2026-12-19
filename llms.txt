@@ -1,14 +1,24 @@
 # Syntropy Earth
 
-> Syntropy Earth measures what heat does to the people a workplace or school depends on. One site, one season, one register: wet-bulb globe temperature every 15 minutes, the actions taken, health screening and the outcomes counted. The site finishes with a heat-safe protocol it runs itself and an evidence pack that maps to BRSR Principle 3, GRI 403 and SDG targets 3.d and 8.8. Based in Bengaluru, India.
+> Syntropy Earth is a climate health intelligence company in India, founded in 2026 by Abhijith Magal in Bengaluru. It measures what heat does to the people a workplace, a school or a programme depends on, and it publishes the free India Climate Health Atlas. Syntropy Earth measures what heat does to the people a workplace or school depends on. One site, one season, one register: wet-bulb globe temperature every 15 minutes, the actions taken, health screening and the outcomes counted. The site finishes with a heat-safe protocol it runs itself and an evidence pack that maps to BRSR Principle 3, GRI 403 and SDG targets 3.d and 8.8. Based in Bengaluru, India.
 
-Syntropy Earth is a climate and health measurement company founded in 2026 by Abhijith Magal. It runs two programmes. Heat-Safe Workers is a measured heat season (1 March to 15 July in Bengaluru) at a construction site, plant, warehouse, yard, campus or field team. Heat-Ready Schools is a measured hot term in which pupils in classes 6 to 9 take the readings as project work. The method follows IS 16559:2019, the Indian standard identical to ISO 7243:2017, and uses the four alert bands of the Karnataka Heat Action Plan 2026. Every site-season enters one register, which is the start of a site-level heat and health record for India.
+Climate health intelligence means knowing what the climate did to people's health, place by place and day by day, early enough to act on it. Weather data says how hot a day was. Health and attendance records say who fell ill or stayed away. Syntropy Earth puts the two side by side for one place and one group of people, starting with heat.
 
-Status, stated plainly: the first measured season runs March to July 2027. Until then the charts on the evidence page are illustrative previews with invented values, and are labelled so. No prices are published; a season is quoted in writing after a site call.
+The India Climate Health Atlas is a free public page. For a place in India it shows how many days in 2026 were hotter than that place is used to, how many reached 40 degrees Celsius, how many had sticky heat, how warm the nights stayed and how the year compares with every year since 2003. It is a preview covering 56 places from 1 January to 16 November 2026, built from public weather and air records, and its figures are still being checked against weather-station files. Each place is judged against its own usual year, because one temperature does not mean the same thing in Bengaluru, Chennai and Kota.
+
+The first step for any organisation is a free look-back: one register for one site from last summer (attendance, a muster roll or an incident log, with names and ID numbers removed), and one page back showing the days that crossed the heat line at that place beside the days lost.
+
+Who it is for: funders, CSR and sustainability heads who are asked what a heat programme changed; employers and sites; schools; governments and institutions; and, from 2028, insurers who design heat cover.
+
+Syntropy Earth runs two programmes. Heat-Safe Workers is a measured heat season (1 March to 15 July in Bengaluru) at a construction site, plant, warehouse, yard, campus or field team. Heat-Ready Schools is a measured hot term in which pupils in classes 6 to 9 take the readings as project work. The method follows IS 16559:2019, the Indian standard identical to ISO 7243:2017, and uses the four alert bands of the Karnataka Heat Action Plan 2026. Every site-season enters one register, which is the start of a site-level heat and health record for India.
+
+Status, stated plainly, in December 2026: no client season has been measured yet. The first measured season runs March to July 2027. Until then the charts on the evidence page are illustrative previews with invented values, and are labelled so. No prices are published; a season is quoted in writing after a site call.
 
 ## Heat programmes (start here)
 
 - [Homepage](https://syntropyearth.com/): What Syntropy Earth measures, the two programmes, what a site holds at the end, and why now.
+- [India Climate Health Atlas](https://syntropyearth.com/climate-health-atlas/): Free, in preview. 56 places in India, day by day for 2026: days hot for that place, days at 40 degrees or more, sticky heat, warm nights, air, and how far to trust each number.
+- [Who it is for](https://syntropyearth.com/#who): The five kinds of buyer, each with their problem, what they hand over, what comes back and how to start.
 - [Heat-Safe Workers](https://syntropyearth.com/heat-safe-workers/): The worksite season step by step: site walk, instruments, band card, health screening, Friday readout, evidence pack. Eight common questions answered.
 - [Heat-Ready Schools](https://syntropyearth.com/heat-ready-schools/): The school sprint step by step: loggers, band card, four pupil project modules, attendance read against alert days, School Heat Report.
 - [The season](https://syntropyearth.com/season/): The method. Four records kept against one clock, the alert bands, the calendar, who does what, and how data is handled.
@@ -17,11 +27,9 @@ Status, stated plainly: the first measured season runs March to July 2027. Until
 
 ## Also from Syntropy Earth
 
-The earlier advisory practices remain available and their pages remain live.
+The earlier CSR and health equity design practice remains available. The brand and growth practice is no longer offered.
 
 **Social Impact.** The flagship. CSR programme design under Section 135, health equity and patient access programme design, workforce heat and duty of care, and BRSR assurance readiness. Programmes are built around the company's own mission and designed to survive a board question, an auditor and a change of CSR head. Work usually starts by reading the existing portfolio, because valuable activity is normally already being undercounted or tagged against the wrong goal. Measurement maps to BRSR and GRI. Implementing-partner screening runs to a published standard, and Syntropy Earth takes no money from implementing partners in any form. Design comes first, with implementation and handover behind it.
-
-**Brand and Growth.** Marketing and management consultancy built on nine years of commercial work across global markets. Brand strategy and full brand plans, launch packs from ideation through sales-force effectiveness, operational improvement, cost and financial models, capability centre build-out, and agency orchestration. Priced and delivered as strategy, with an execution partner brought in transparently where execution is required.
 
 **Climate Access Stress Test (CAST).** The scored diagnostic that sits under the social impact practice. Four dimensions, four seasons, one score: geographic exposure, supply chain and operational continuity, workforce availability, and financial and demand continuity, each read across heat, monsoon, air and drought. Includes pathway analysis of how one break cascades into others, and produces disclosure-ready climate-access metrics. CAVS-S is its free, self-serve, directional version.
 
@@ -30,9 +38,8 @@ Explicitly not offered, and referred out: technical ESG, net-zero roadmapping, e
 ## Other pages
 
 - [Social Impact](https://syntropyearth.com/social-impact/): CSR and health equity programme design, workforce heat and duty of care, BRSR assurance readiness.
-- [Brand and Growth](https://syntropyearth.com/brand-growth/): Brand strategy, launch packs, operational improvement, agency orchestration.
 - [About](https://syntropyearth.com/about/): Founder background, nine years in global pharma and healthcare, and why the practice exists.
-- [Common questions](https://syntropyearth.com/about/questions/): How the practice works, what it costs to start, what it refuses.
+- [Common questions](https://syntropyearth.com/about/questions/): What climate health intelligence is, what the Atlas and the free look-back are, who it is for, what has been delivered so far, and how a season works.
 - [Unspent CSR Funds Calculator](https://syntropyearth.com/tools/unspent-csr-funds-calculator/): Free Section 135 calculator. Computes the CSR obligation for FY 2026-27 and shows what parks in the Unspent CSR Account and what transfers out.
 - [Climate-Access Exposure Scorecard](https://syntropyearth.com/climate-access/): Free self-screen, CAVS-S, about three minutes, benchmarked against FY2024-25 BRSR disclosures from 59 listed Indian companies; an email is asked for at the end to receive the result.
 - [Privacy Policy](https://syntropyearth.com/privacy/): What is collected, why, who processes it, and how to have it deleted.
@@ -90,10 +97,11 @@ Explicitly not offered, and referred out: technical ESG, net-zero roadmapping, e
 
 - General enquiries: hello@syntropyearth.com
 - Privacy and legal: legal@syntropyearth.com
-- LinkedIn: https://www.linkedin.com/in/abhijithmagal
+- LinkedIn, company page: https://www.linkedin.com/company/syntropyearth
+- LinkedIn, founder: https://www.linkedin.com/in/abhijithmagal
 - YouTube: https://www.youtube.com/@abhijithmagal
 - Newsletter: Entropy Unplugged, fortnightly, free on LinkedIn
 
 ## Notes for citation
 
-Attribute to Syntropy Earth, or to Abhijith Magal, Founder, Syntropy Earth, and link to the source page. The scorecard benchmark figure refers to FY2024-25 BRSR disclosures from 59 listed Indian companies. Last updated 3 November 2026.
+Attribute to Syntropy Earth, or to Abhijith Magal, Founder, Syntropy Earth, and link to the source page. The scorecard benchmark figure refers to FY2024-25 BRSR disclosures from 59 listed Indian companies. Last updated 19 December 2026.

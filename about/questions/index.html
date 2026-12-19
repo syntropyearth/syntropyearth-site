@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,7 +19,7 @@
 <meta property="og:image" content="https://syntropyearth.com/og-image-2026-09.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Syntropy Earth, social impact and climate-health advisory">
+<meta property="og:image:alt" content="Syntropy Earth, Climate Health Intelligence">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Common questions | Syntropy Earth">
@@ -35,7 +35,7 @@
 <!-- Bump ?v= whenever styles.css changes. netlify.toml sets a one-year
      immutable cache, so an un-bumped string means nobody sees the new CSS. -->
 <link rel="stylesheet" href="/styles.css?v=330">
-<link rel="stylesheet" href="/v11.css?v=4">
+<link rel="stylesheet" href="/v11.css?v=6">
 
 <!-- ANALYTICS: GTM-WG7CWTHG is injected site-wide by Netlify Snippet Injection.
      It must NOT be hardcoded here, and gtag.js is not loaded on this site.
@@ -53,8 +53,11 @@
       "url": "https://syntropyearth.com/",
       "logo": "https://syntropyearth.com/favicon.svg",
       "email": "hello@syntropyearth.com",
-      "description": "Syntropy Earth is a founder-led advisory firm running two practices: social impact programme design and delivery, and brand and growth consultancy.",
-      "areaServed": "Worldwide",
+      "description": "Syntropy Earth is a climate health intelligence company in India. It measures what heat does to the people a workplace, a school or a programme depends on, and publishes the free India Climate Health Atlas.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Bengaluru",
@@ -63,12 +66,29 @@
       },
       "founder": {
         "@type": "Person",
+        "@id": "https://syntropyearth.com/about/#person",
         "name": "Abhijith Magal",
-        "jobTitle": "Founder"
+        "sameAs": [
+          "https://orcid.org/0009-0005-4026-5462",
+          "https://www.linkedin.com/in/abhijithmagal"
+        ]
       },
       "sameAs": [
+        "https://www.linkedin.com/company/syntropyearth",
         "https://www.linkedin.com/in/abhijithmagal",
         "https://www.youtube.com/@abhijithmagal"
+      ],
+      "slogan": "Climate Health Intelligence",
+      "foundingDate": "2026-06-22",
+      "knowsAbout": [
+        "climate health intelligence",
+        "occupational heat stress",
+        "wet-bulb globe temperature",
+        "heat action plans",
+        "climate and health",
+        "heat safety in schools",
+        "BRSR Principle 3",
+        "GRI 403"
       ]
     },
     {
@@ -98,6 +118,46 @@
       "@type": "FAQPage",
       "@id": "https://syntropyearth.com/about/questions/#faq",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is climate health intelligence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Knowing what the climate did to people's health, place by place and day by day, early enough to act on it. Weather data says how hot a day was. Health and attendance records say who fell ill or stayed away. Climate health intelligence puts the two side by side for one place and one group of people, so the person responsible can see which days did the harm and what to change before next season. Syntropy Earth starts with heat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the India Climate Health Atlas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A free public page for places in India. Pick a place and it shows how many days in 2026 were hotter than that place is used to, how many reached 40°C, how many had sticky heat, how warm the nights stayed, and how the year compares with every year since 2003. It is built from public weather and air records. It is a preview: the figures are still being checked against weather-station files, and the page says how far to trust each number. Open the Atlas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a free look-back?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The first thing to ask for. You send one register for one site from last summer: attendance, a muster roll or an incident log, with names and ID numbers removed. One page comes back showing the days that crossed the heat line at that place, beside the days you lost. It costs nothing and commits you to nothing. It shows whether a measured season would be worth it. Ask for one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is it for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Five kinds of people. Funders, CSR and sustainability heads who paid for a heat programme and are asked what it changed. Employers and sites that want to know which hours heat took. Schools deciding which days to shift or close. Governments and institutions that need a place-by-place count. Insurers designing heat cover, from 2028."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What has Syntropy Earth delivered so far?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As of December 2026: the India Climate Health Atlas is in preview, and two methods are published with DOIs, the Continuity Cohort Method and the Implementation Partner Screening Standard. No client season has been measured yet. The first measured seasons run from March to July 2027. Until then the charts on the evidence page are illustrative and are labelled so."
+          }
+        },
         {
           "@type": "Question",
           "name": "What is a measured heat season?",
@@ -151,7 +211,7 @@
           "name": "What does Syntropy Earth actually do?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Two things. The social impact practice designs and runs CSR, health equity and patient access programmes, ending in an impact number you can defend to a board and an assurer. The brand and growth practice covers marketing and management consultancy: brand strategy and full brand plans, launch packs from ideation through sales-force effectiveness, operational improvement, cost and financial models, and agency orchestration."
+            "text": "Syntropy Earth is a climate health intelligence company in India. It measures what heat does to the people a workplace, a school or a programme depends on, and it publishes the free India Climate Health Atlas. Paid work runs through two programmes, Heat-Safe Workers and Heat-Ready Schools. The earlier CSR and health equity design practice remains available under Social Impact."
           }
         },
         {
@@ -159,7 +219,7 @@
           "name": "Is this a consultancy or an agency?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A consultancy. The work produces strategy, programme design and measurement architecture, and where execution is needed it is orchestrated across specialist partners rather than delivered in-house. That keeps the advice independent of who gets the production budget."
+            "text": "A measurement company. The work produces counts, a heat-safe protocol the site runs itself, and a report an assurer can read. Where a programme needs delivery partners, they are named in writing before anything starts."
           }
         },
         {
@@ -175,7 +235,7 @@
           "name": "Where are you based?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bengaluru, India, working globally. Engagements run remotely with field work on site where the programme requires it."
+            "text": "Bengaluru, India. The work is in India only. Site walks in person happen in Karnataka. Everywhere else in India starts with a call and a few photographs."
           }
         },
         {
@@ -207,7 +267,7 @@
           "name": "Do you take on work outside climate and health?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The brand and growth practice does, routinely. Launches, portfolio strategy, operating improvement and agency orchestration have no climate component unless the market itself has one."
+            "text": "No. The brand and growth practice is no longer offered. Everything here is climate and health: heat first, then what heat sets off."
           }
         },
         {
@@ -275,9 +335,10 @@
         <path class="arc arc-3" d="M 24,15 A 9,9 0 0,1 33,24" stroke="#E4571B" stroke-width="1.75" stroke-linecap="round"/>
         <circle class="dot" cx="24" cy="24" r="2.5" fill="#E4571B"/>
       </svg>
-      <span class="wordmark">Syntropy Earth</span>
+      <span class="brand-lockup"><span class="wordmark">Syntropy Earth</span><span class="brand-tag">Climate Health Intelligence</span></span>
     </a>
     <div class="nav-links">
+      <a href="/climate-health-atlas/">Climate Health Atlas</a>
       <a href="/heat-safe-workers/">Heat-Safe Workers</a>
       <a href="/heat-ready-schools/">Heat-Ready Schools</a>
       <a href="/season/">The season</a>
@@ -301,7 +362,6 @@
             <a href="/climate-access/">Climate access (CAST)</a>
             <a href="/guide/">Guide</a>
             <a href="/conversations/">Conversations</a>
-            <a href="/brand-growth/">Brand &amp; Growth</a>
           </span>
         </span>
       </span>
@@ -312,6 +372,7 @@
 </nav>
 
 <div class="mobile-menu" id="mobile-menu">
+  <a href="/climate-health-atlas/">Climate Health Atlas</a>
   <a href="/heat-safe-workers/">Heat-Safe Workers</a>
   <a href="/heat-ready-schools/">Heat-Ready Schools</a>
   <a href="/season/">The season</a>
@@ -321,6 +382,7 @@
     <a href="/about/">About</a>
     <a class="mm-sub" href="/about/">Company and founder</a>
     <a class="mm-sub" href="/about/questions/">Common questions</a>
+    <a class="mm-sub" href="/#who">Who it is for</a>
   </span>
   <span class="mm-group">
     <span class="mm-group-label">More</span>
@@ -329,7 +391,6 @@
     <a class="mm-sub" href="/climate-access/">Climate access (CAST)</a>
     <a class="mm-sub" href="/guide/">Guide</a>
     <a class="mm-sub" href="/conversations/">Conversations</a>
-    <a class="mm-sub" href="/brand-growth/">Brand &amp; Growth</a>
   </span>
   <a class="btn btn-primary" href="/book/" data-ev="nav_book_mobile">Book a site call</a>
 </div>
@@ -339,7 +400,7 @@
   <div class="wrap page-hero-inner">
     <p class="label">Common Questions</p>
     <h1>Answers, before <em>you get in touch.</em></h1>
-    <p class="lead">The questions that come up most often in first conversations. If yours is not here, ask it directly and you will get a straight answer.</p>
+    <p class="lead">What the company is, what is free, what a season involves and where things stand. If yours is not here, ask it directly and you will get a straight answer.</p>
   </div>
 </header>
 
@@ -349,6 +410,33 @@
 <section class="section section--warm">
   <div class="wrap">
     <div class="faq faq--page">
+<!-- climate health intelligence block: added 19 December 2026 -->
+    <div class="faq-group faq-group--split reveal">
+      <div class="faq-head"><svg class="ico ico--lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><p class="label">Climate Health Intelligence</p><p class="faq-head-line">What the company is, what is free, and where things stand. <a href="/climate-health-atlas/">The Atlas</a> &middot; <a href="/#who">Who it is for</a></p></div>
+      <div class="faq-items">
+      <details class="faq-item">
+        <summary><h3>What is climate health intelligence?</h3><span class="faq-chev" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>Knowing what the climate did to people's health, place by place and day by day, early enough to act on it. Weather data says how hot a day was. Health and attendance records say who fell ill or stayed away. Climate health intelligence puts the two side by side for one place and one group of people, so the person responsible can see which days did the harm and what to change before next season. Syntropy Earth starts with heat.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><h3>What is the India Climate Health Atlas?</h3><span class="faq-chev" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>A free public page for places in India. Pick a place and it shows how many days in 2026 were hotter than that place is used to, how many reached 40&deg;C, how many had sticky heat, how warm the nights stayed, and how the year compares with every year since 2003. It is built from public weather and air records. It is a preview: the figures are still being checked against weather-station files, and the page says how far to trust each number. <a href="/climate-health-atlas/">Open the Atlas</a>.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><h3>What is a free look-back?</h3><span class="faq-chev" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>The first thing to ask for. You send one register for one site from last summer: attendance, a muster roll or an incident log, with names and ID numbers removed. One page comes back showing the days that crossed the heat line at that place, beside the days you lost. It costs nothing and commits you to nothing. It shows whether a measured season would be worth it. <a href="/book/">Ask for one</a>.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><h3>Who is it for?</h3><span class="faq-chev" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>Five kinds of people. <a href="/#funders">Funders, CSR and sustainability heads</a> who paid for a heat programme and are asked what it changed. <a href="/#employers">Employers and sites</a> that want to know which hours heat took. <a href="/#schools">Schools</a> deciding which days to shift or close. <a href="/#governments">Governments and institutions</a> that need a place-by-place count. <a href="/#insurers">Insurers</a> designing heat cover, from 2028.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><h3>What has Syntropy Earth delivered so far?</h3><span class="faq-chev" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>As of December 2026: the India Climate Health Atlas is in preview, and two methods are published with DOIs, the <a href="/thinking/continuity-cohort-method/">Continuity Cohort Method</a> and the <a href="/thinking/implementing-partner-screening/">Implementation Partner Screening Standard</a>. No client season has been measured yet. The first measured seasons run from March to July 2027. Until then the charts on the evidence page are illustrative and are labelled so.</p></div>
+      </details>
+      </div>
+    </div>
+
 <!-- v1.1 heat block -->
     <div class="faq-group faq-group--split reveal">
       <div class="faq-head"><svg class="ico ico--lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><p class="label">Heat programmes</p><p class="faq-head-line">The measured season, for worksites and schools. <a href="/heat-safe-workers/">Workers</a> &middot; <a href="/heat-ready-schools/">Schools</a> &middot; <a href="/book/" data-ev="questions_book">Book a site call</a></p></div>
@@ -385,11 +473,11 @@
       <div class="faq-items">
       <details class="faq-item">
         <summary><h3>What does Syntropy Earth actually do?</h3><span class="faq-chev" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>Two things. The social impact practice designs and runs CSR, health equity and patient access programmes, ending in an impact number you can defend to a board and an assurer. The brand and growth practice covers marketing and management consultancy: brand strategy and full brand plans, launch packs from ideation through sales-force effectiveness, operational improvement, cost and financial models, and agency orchestration.</p></div>
+        <div class="faq-a"><p>Syntropy Earth is a climate health intelligence company in India. It measures what heat does to the people a workplace, a school or a programme depends on, and it publishes the free <a href="/climate-health-atlas/">India Climate Health Atlas</a>. Paid work runs through two programmes, <a href="/heat-safe-workers/">Heat-Safe Workers</a> and <a href="/heat-ready-schools/">Heat-Ready Schools</a>. The earlier CSR and health equity design practice remains available under <a href="/social-impact/">Social Impact</a>.</p></div>
       </details>
       <details class="faq-item">
         <summary><h3>Is this a consultancy or an agency?</h3><span class="faq-chev" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>A consultancy. The work produces strategy, programme design and measurement architecture, and where execution is needed it is orchestrated across specialist partners rather than delivered in-house. That keeps the advice independent of who gets the production budget.</p></div>
+        <div class="faq-a"><p>A measurement company. The work produces counts, a heat-safe protocol the site runs itself, and a report an assurer can read. Where a programme needs delivery partners, they are named in writing before anything starts.</p></div>
       </details>
       <details class="faq-item">
         <summary><h3>Who is behind the firm?</h3><span class="faq-chev" aria-hidden="true"></span></summary>
@@ -397,7 +485,7 @@
       </details>
       <details class="faq-item">
         <summary><h3>Where are you based?</h3><span class="faq-chev" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>Bengaluru, India, working globally. Engagements run remotely with field work on site where the programme requires it.</p></div>
+        <div class="faq-a"><p>Bengaluru, India. The work is in India only. Site walks in person happen in Karnataka. Everywhere else in India starts with a call and a few photographs.</p></div>
       </details>
       </div>
     </div>
@@ -419,7 +507,7 @@
       </details>
       <details class="faq-item">
         <summary><h3>Do you take on work outside climate and health?</h3><span class="faq-chev" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>The brand and growth practice does, routinely. Launches, portfolio strategy, operating improvement and agency orchestration have no climate component unless the market itself has one.</p></div>
+        <div class="faq-a"><p>No. The brand and growth practice is no longer offered. Everything here is climate and health: heat first, then what heat sets off.</p></div>
       </details>
       </div>
     </div>
@@ -489,7 +577,7 @@
 </section>
 
 <footer class="footer">
-  <p class="footer-line">Syntropy Earth measures what heat does to the people a workplace or school depends on, one season at a time. <a href="/heat-safe-workers/">Heat-Safe Workers</a>, <a href="/heat-ready-schools/">Heat-Ready Schools</a>, or <a href="/book/" data-ev="footer_book">book a site call</a>.</p>
+  <p class="footer-line">Syntropy Earth is a climate health intelligence company. It measures what heat does to the people a workplace, a school or a programme depends on, one season at a time. <a href="/climate-health-atlas/">See your city in the Atlas</a>, <a href="/heat-safe-workers/">Heat-Safe Workers</a>, <a href="/heat-ready-schools/">Heat-Ready Schools</a>, or <a href="/book/" data-ev="footer_book">book a site call</a>.</p>
   <div class="footer-inner">
     <div>
       <div class="footer-brand">
@@ -501,12 +589,13 @@
       </svg>
         <span class="wordmark">Syntropy Earth</span>
       </div>
-      <p class="footer-tag">Heat and health &middot; measured at the site</p>
+      <p class="footer-tag">Climate Health Intelligence</p>
     </div>
 
     <div class="footer-cols footer-cols-3">
       <div class="footer-col">
         <h4>Heat programmes</h4>
+        <a href="/climate-health-atlas/">India Climate Health Atlas</a>
         <a href="/heat-safe-workers/">Heat-Safe Workers season</a>
         <a href="/heat-ready-schools/">Heat-Ready Schools sprint</a>
         <a href="/season/">The season: how it works</a>
@@ -521,9 +610,9 @@
         <a href="/climate-access/">Climate access (CAST)</a>
         <a href="/guide/">Guide</a>
         <a href="/conversations/">Conversations</a>
-        <a href="/brand-growth/">Brand &amp; Growth</a>
         <a href="/about/">About</a>
         <a href="/about/questions/">Common questions</a>
+        <a href="/#who">Who it is for</a>
       </div>
       <div class="footer-col">
         <h4>Connect</h4>
@@ -545,7 +634,7 @@
   </div>
 </footer>
 
-<script src="/js/main.js?v=340"></script>
+<script src="/js/main.js?v=341"></script>
 <script src="/js/v11.js?v=3"></script>
 </body>
 </html>
